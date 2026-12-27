@@ -1,14 +1,9 @@
-<a href="https://praveenkumare1.github.io/portfolio/">
-  <picture>
-    <source media="(max-width: 767px)" srcset="./assets/mobile.webp">
-    <img src="./assets/profile.webp" width="100%" alt="Praveen Kumar E, third-year AI and Data Science student in Tamil Nadu. My projects include offline-gpt for local chat and campus-ai for comparing colleges. Open my portfolio.">
-  </picture>
-</a>
+## Hi, I’m Praveen.
 
-<p align="center">
-  <a href="https://praveenkumare1.github.io/portfolio/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/PraveenKumarE1/offline-gpt">Offline GPT</a> &nbsp; · &nbsp;
-  <a href="https://github.com/PraveenKumarE1/campus-ai">Campus AI</a> &nbsp; · &nbsp;
-  <a href="https://praveenkumare1.github.io/portfolio/certificates.html">Certificates</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/praveen-kumar-e-952444358">LinkedIn</a>
-</p>
+I’m a third-year AI and Data Science student. I build tools that run on everyday laptops, from a [local chatbot](https://github.com/PraveenKumarE1/offline-gpt) that works offline to a [computer vision prototype](https://github.com/PraveenKumarE1/driver-drowsiness-detection-) that tracks blinking and yawning.
+
+I also built [Campus AI](https://github.com/PraveenKumarE1/campus-ai) to help students compare colleges, fees and admission cutoffs.
+
+`Python` `Java` `TypeScript` `React` `OpenCV` `SQL`
+
+[Portfolio](https://praveenkumare1.github.io/portfolio/) &nbsp; · &nbsp; [Certificates](https://praveenkumare1.github.io/portfolio/certificates.html) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/praveen-kumar-e-952444358)
